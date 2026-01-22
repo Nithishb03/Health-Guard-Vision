@@ -1,0 +1,9 @@
+Arduino Uno Pin Configuration
+
+LED 1 → Digital Pin 2 / 8
+LED 2 → Digital Pin 3 / 9
+LED 3 → Digital Pin 4 / 10
+LED 4 → Digital Pin 5 / 11
+LED 5 → Digital Pin 12
+
+All LEDs connected via 220Ω resistors to GND

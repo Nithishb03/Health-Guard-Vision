@@ -1,0 +1,6 @@
+ # Python libraries
+ opencv-python
+mediapipe
+cvzone
+pyfirmata
+numpy
