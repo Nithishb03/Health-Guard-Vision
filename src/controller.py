@@ -12,6 +12,7 @@ led_4 = board.get_pin('d:11:o')
 led_5 = board.get_pin('d:12:o')
 
 def led(fingerUp):
+    """Controls the state of five LEDs based on the values provided in the fingerUp list, writing a high signal if a value is 1 or a low signal otherwise."""
     leds = [led_1, led_2, led_3, led_4, led_5]
 
     for i in range(5):
